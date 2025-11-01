@@ -1,0 +1,9 @@
+# Node / Tailwind
+node_modules/
+dist/
+.cache/
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
